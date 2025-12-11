@@ -7,18 +7,17 @@
 	<parent>
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-starter-parent</artifactId>
-		<version>4.0.0-RC2</version>
+		<version>3.1.4</version>
 		<relativePath />
 	</parent>
 
 	<groupId>org.delcom</groupId>
-	<artifactId>spring-todos</artifactId>
+	<artifactId>sistem-reservasi-lapangan</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>Spring Todos</name>
-	<description>Todo Application with Spring Boot</description>
+	<name>Sistem Reservasi Lapangan</name>
 
 	<properties>
-		<java.version>25</java.version>
+		<java.version>17</java.version>
 		<maven.compiler.source>${java.version}</maven.compiler.source>
 		<maven.compiler.target>${java.version}</maven.compiler.target>
 		<!-- Versi plugin yang digunakan -->
